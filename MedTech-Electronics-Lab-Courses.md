@@ -7,7 +7,7 @@ You will assemble a relatively complex electronic circuit that generates clicks 
 You will model and realise an electronic circuit that reacts on you touching a wire. For this we use our favourite electronics simulator LTSpice. You will realise the circuit on a busboard (a.k.a. perfboard) and adapt it, guided by your calculations. In this project you will learn how to model as well as assemble. You can take the touch sensor home after the lab.
 
 ## [Arduino LED array](Arduino-LED-array) - program a microprocessor
-You will attach light emitting diodes to an Arduino microprocessor, and program the Arduino to generate a flashing pattern of your choice. In this project you will learn how to program an Arduino and interface it with hardware. The Arduino's are too expensive give away.
+You will attach light emitting diodes to an Arduino microprocessor, and program the Arduino to generate a flashing pattern of your choice. In this project you will learn how to program an Arduino and interface it with hardware. You have to return the Arduino's, they are expensive.
 
 # Preparation
 For all three projects you will need to be able to solder and use a multimeter:
