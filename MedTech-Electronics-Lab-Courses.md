@@ -8,3 +8,7 @@ You will model and realise an electronic circuit that reacts on you touching a w
 
 # Arduino LED array - program a microprocessor
 You will attach light emitting diodes to an Arduino microprocessor, and program the Arduino to generate a flashing pattern of your choice. In this project you will learn how to program an Arduino and interface it with hardware. 
+
+For all three projects you will need to be able to solder and use a multimeter:
+* Soldering: watch this [video](https://www.youtube.com/watch?v=5BIZi_vhtpA)) (up to 21:20)
+* Multimeter. Watch this [video](https://youtu.be/InJhgwmj2So?si=ldFvHFEmgfG_lMDk&t=1205) from 20:05 onwards.
