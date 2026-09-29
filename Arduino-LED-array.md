@@ -21,7 +21,7 @@ Assemble the circuit on the LED board. Note that the LEDs have a positive and ne
 
 # Upload your sketch
 
-To get you started, we have written a minimal sketch led.ino that will blink a LED on port 2. Upload the sketch to the Arduino, see for instructions this [Arduino documentation](https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-uploading-a-sketch/)
+To get you started, we have written a minimal sketch [led.ino](https://github.com/LeonAbelmann/MedTechMinor/tree/main/led} that will blink a LED on port 2. Upload the sketch to the Arduino, see for instructions this [Arduino documentation](https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-uploading-a-sketch/)
 
 # Expand
 If you have your LED blinking, it is time to experiment. You have the option to use more LEDS, and you can change LED intensity by using [pulse width modulation] (https://en.wikipedia.org/wiki/Pulse-width_modulation). Instructions can be found in the [Arduino Documentation](https://support.arduino.cc/hc/en-us/articles/9350537961500-Use-PWM-output-with-Arduino)
