@@ -4,7 +4,7 @@ You can choose from three lab courses, each addressing slightly different aspect
 ## Metronome - build an electronic circuit
 You will assemble a relatively complex electronic circuit that generates clicks using a small loudspeaker. You can adjust the repetition rate with a potmeter. In this lab course you mainly learn how to interpret an electronic diagram and realize it on a busboard. You will be soldering a lot. You can take the metronome home after the lab.
 
-## Touch sensor - model and build a simple electronic circuit
+## [Touch sensor](https://github.com/LeonAbelmann/MedTechMinor/wiki/Touch-sensor) - model and build a simple electronic circuit
 You will model and realise an electronic circuit that reacts on you touching a wire. For this we use our favourite electronics simulator LTSpice. You will realise the circuit on a busboard and adapt it, guided by your calculations. In this project you will learn how to model as well as assemble. You can take the touch sensor home after the lab.
 
 ## [Arduino LED array](Arduino-LED-array) - program a microprocessor
