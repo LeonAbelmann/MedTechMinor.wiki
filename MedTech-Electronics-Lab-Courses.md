@@ -1,4 +1,3 @@
-# Projects
 You can choose from three lab courses, each addressing slightly different aspects of electronics.
 
 ## [Metronome](https://github.com/LeonAbelmann/MedTechMinor/wiki/Metronome) - build an electronic circuit
