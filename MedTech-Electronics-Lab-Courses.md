@@ -14,3 +14,6 @@ For all three projects you will need to be able to solder and use a multimeter:
 * Soldering: watch this [video](https://youtu.be/rK38rpUy568?si=JfQn_XWrPSsmDEJG). Note that we use leadfree solder. Because we have no fume collectors, we solder without extra flux.
 * Busboards: watch this [video](https://youtu.be/l9Kbr8cPqOE?si=os6mHzdSBf7Ztdyo) (up to 21:20)
 * Multimeter: watch this [video](https://youtu.be/InJhgwmj2So?si=ldFvHFEmgfG_lMDk&t=1205) from 20:05 onwards.
+
+# Time and location
+The lab takes places on October 6 and 13 from 13:45 - 17:30, in the [Tellegen hal](https://microelectronics.tudelft.nl/eee/tellegen_hall/) of EWI (Building 36, follow signs to low part of building).
