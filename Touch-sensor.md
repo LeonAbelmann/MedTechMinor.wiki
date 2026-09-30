@@ -8,4 +8,7 @@ LTSpice is a light-weight open source program to model voltages and currents in 
 We have prepared an [LTSpice input file](https://github.com/LeonAbelmann/MedTechMinor/tree/main/ltspice) for you which already has the correct transistor, a power source and some resistors. You can use it as an template to predict the currents in your circuit. 
 
 # Assembling the touch sensor
-Study these [instructions](https://www.instructables.com/Touch-Sensor-Using-BC547/), and then implement it on a busboard so you can take it home.
+Study these [instructions](https://www.build-electronic-circuits.com/touch-sensor-circuit/), but implement it on a busboard so you can take it home.
+
+<img width="989" height="623" alt="image" src="https://github.com/user-attachments/assets/d346eccb-97a2-40da-afcc-7d5ac95404b0" />
+
